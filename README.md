@@ -28,22 +28,22 @@ The database consists of 5 interrelated tables:
 
 ## Project Phases
 
-### Phase 1 — Database Schema Design
+### Phase 1: Database Schema Design
 - Designed normalized schema with 5 tables
 - Implemented primary keys, foreign keys & constraints
 - Applied correct data types for financial data
 
-### Phase 2 — Data Insertion
+### Phase 2: Data Insertion
 - Inserted 111+ realistic records across all tables
 - Maintained referential integrity through foreign keys
 
-### Phase 3 — Data Cleaning
+### Phase 3: Data Cleaning
 - Identified and fixed NULL values using COALESCE
 - Removed duplicate transactions using ROW_NUMBER()
 - Fixed invalid negative salary using subquery AVG
 - Removed test/dummy data using DELETE
 
-### Phase 4 — Exploratory Data Analysis
+### Phase 4: Exploratory Data Analysis
 - Employee distribution per department
 - Salary analysis (AVG & SUM) by department
 - Income vs Expense breakdown
@@ -51,7 +51,7 @@ The database consists of 5 interrelated tables:
 - Monthly revenue trends
 - Transaction status breakdown
 
-### Phase 5 — KPI Queries
+### Phase 5: KPI Queries
 - Net Profit (Revenue - Expenses)
 - Month over Month Revenue Growth % using LAG()
 - Budget Variance per Department using CASE WHEN
